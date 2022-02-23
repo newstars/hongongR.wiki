@@ -1,3 +1,6 @@
-Welcome to the hongongR wiki!
+# <혼자 공부하는 R 데이터 분석> 정오표 입니다.
 
-https://github.com/newstars/hongongR/wiki/%EC%98%A4%ED%83%88%EC%9E%90---%EC%A0%95%EC%98%A4%ED%91%9C-(2022.1.7)
+|페이지|챕터|유형|오탈자|수정|
+|------|---|---|---|---|
+|p403|8-1|띄어쓰기|`![](C:/Rstudy/image.png){width = 100px, height = 100px }`|`![](C:/Rstudy/image.png){width=100px, height=100px}`|
+
